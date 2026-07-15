@@ -1,16 +1,16 @@
-## Hi there 👋
+# Feng Yang
 
-<!--
-**yfjelley/yfjelley** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build scoped software products and automation systems with explicit operating boundaries, acceptance checks, source-code handover, and runbooks.
 
-Here are some ideas to get you started:
+Current service focus through [ICOJF Studio](https://icojf.com/):
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [AI agent development](https://icojf.com/en/ai-agent-development-services/) for controlled business workflows
+- [AI agent pilot scope and cost](https://icojf.com/en/ai-agent-development-cost/), starting from $8,000
+- [AI agent CRM integration](https://icojf.com/en/ai-agent-crm-integration/) with permissions and approval controls
+- [API integration development](https://icojf.com/en/api-integration-development/) for webhooks, data sync, retries, and audit logs
+- [Workflow automation development](https://icojf.com/en/workflow-automation-development/) with exception queues and human review
+- [SaaS MVP development](https://icojf.com/en/saas-mvp-development/) with admin workflows and operational handover
+
+My preferred first engagement is one real workflow with known inputs, approved tools, repeatable evaluation cases, visible failure handling, and an accountable acceptance owner.
+
+For a project discussion, use the [ICOJF Studio project brief](https://icojf.com/contact/) or email [contact@icojf.com](mailto:contact@icojf.com).
